@@ -1,32 +1,21 @@
 <div align="center">
 
-<h1>QR Studio</h1>
+# QR Studio
 
 <img src="logo.png" alt="QR Studio Logo" width="120" />
 
-<p><strong>A fast, offline-ready QR code generator, customizer, and scanner — available as a Web App and Android APK.</strong></p>
+**Fast, private, and 100% offline QR code generator & scanner.**
 
-<p>
-  Web & Android App | Offline QR Generation | Custom Shapes & Colors | Center Logo | Built-in Scanner
-</p>
+Custom Shapes | Custom Colors | Center Logo | Live Camera & Image Scanner
 
-<p>
-  <img src="https://img.shields.io/badge/platform-Web%20%26%20Android%20APK-2563eb?style=flat-square" alt="Platform" />
-  <img src="https://img.shields.io/badge/mode-Offline%20Ready-059669?style=flat-square" alt="Offline" />
-  <img src="https://img.shields.io/badge/UI-iOS%20Dark%20%26%20Light-111114?style=flat-square" alt="UI" />
-  <img src="https://img.shields.io/badge/languages-EN%20%7C%20AR-7c3aed?style=flat-square" alt="Languages" />
-</p>
+[https://img.shields.io/badge/platform-Web%20%7C%20Android-blue]
+[https://img.shields.io/badge/mode-100%25%20Offline-brightgreen]
+[https://img.shields.io/badge/language-AR%20%7C%20EN-purple]
+[https://img.shields.io/badge/license-MIT-lightgrey]
 
-<p>
-  <a href="https://bmrmc.github.io/QR-STUDIO/">Open Website</a> |
-  <a href="https://github.com/BMRMC/QR-STUDIO/releases/latest">Download Android APK</a> |
-  <a href="https://github.com/BMRMC/QR-STUDIO/issues">Report an Issue</a> |
-  <a href="#arabic-version">النسخة العربية</a>
-</p>
+[Open Web App](https://qr-studioapp.github.io/) | [Download APK](https://github.com/qr-studioapp/qr-studioapp.github.io/releases/latest) | [Report an issue](https://github.com/qr-studioapp/qr-studioapp.github.io/issues)
 
-<p>
-  Zero ads. Zero tracking. Built for speed, privacy, and clean design on both browsers and Android devices.
-</p>
+Independently built and maintained for privacy-first, ad-free QR creation.
 
 </div>
 
@@ -34,42 +23,26 @@
 
 ## Features
 
-- **Website & Android App:** Use it instantly from any browser or install the native Android APK.
-- **Instant QR Generator:** Turn any URL or text into a scannable QR code in real time.
-- **Custom Shapes & Colors:** Choose from 4 styles (Square, Rounded, Dots, Classy) with custom colors and a low-contrast warning.
-- **Center Logo Support:** Pick any image from your gallery to place cleanly in the center of the QR code.
-- **High-Res Export:** Download your QR code as a `1024×1024` PNG image.
-- **Built-in Scanner:** Scan QR codes via live camera or by uploading an image.
-- **Dark & Light Themes:** Defaults to sleek black mode with a Sun/Moon toggle to switch to light mode.
-- **Bilingual (AR / EN):** General Arabic by default with instant switching to English (`RTL / LTR`).
-
-## How to Use
-
-- **Website (GitHub Pages):** Open [the live website](https://bmrmc.github.io/QR-STUDIO/) directly in your browser (also installable via **Add to Home Screen**).
-- **Android App (APK):** Go to [Releases](https://github.com/BMRMC/QR-STUDIO/releases/latest), download the `.apk` file, and install it on your phone.
+- **100% Offline Generation:** Built with a pure JavaScript ISO/IEC 18004 QR engine — no external servers or tracking.
+- **Custom Design:** Choose between 4 QR styles (Square, Rounded, Dots, Classy), custom foreground/background colors, and an optional center logo from your gallery.
+- **Built-in Scanner:** Scan QR codes directly using your device camera or by uploading an image.
+- **High-Res Export:** Save crisp `1024×1024` PNG images with one tap.
+- **Clean UI:** Minimalist dark/light theme with instant Arabic & English (`RTL` / `LTR`) switching.
 
 ---
 
-<div id="arabic-version" dir="rtl">
+<div dir="rtl">
 
-## النسخة العربية — QR Studio
+## المميزات (العربية)
 
-تطبيق وموقع ويب خفيف وسريع لصناعة وتخصيص ومسح رموز **QR Code** بدون إعلانات وبواجهة مستوحاة من تصميم iOS، متاح للاستخدام كموقع ويب أو كتطبيق أندرويد (APK) ويعمل أوفلاين.
+**استوديو QR سريع، آمن، ويعمل بدون إنترنت بالكامل.**
 
-### المميزات
+- **توليد بدون إنترنت 100%:** محرك QR مدمج بالكامل دون إرسال بياناتك لأي خادم خارجي.
+- **تخصيص كامل:** اختر من بين 4 أشكال (مربع، ناعم، دوائر، كلاسيك)، مع تخصيص الألوان وإضافة شعار أو صورة في المنتصف من المعرض.
+- **ماسح QR مدمج:** امسح أي رمز عبر الكاميرا مباشرة أو من خلال رفع صورة من جهازك.
+- **حفظ بدقة عالية:** تصدير الصور بدقة `1024×1024` PNG بضغطة زر.
+- **واجهة أنيقة:** وضع ليلي ونهاري مع دعم كامل للغة العربية والإنجليزية.
 
-- **موقع وتطبيق أندرويد:** استخدمه مباشرة من المتصفح أو ثبّته كتطبيق APK على هاتفك.
-- **صانع QR فوري:** تحويل أي رابط أو نص إلى رمز QR بشكل مباشر.
-- **تخصيص الشكل واللون:** 4 أنماط مختلفة للكود (مربع، ناعم، دوائر، كلاسيك) مع اختيار الألوان وتنبيه التباين.
-- **إضافة شعار من المعرض:** وضع أي صورة أو شعار في منتصف رمز الـ QR مع الحفاظ على قابلية المسح.
-- **حفظ بدقة عالية:** تنزيل صورة رمز الـ QR بصيغة PNG بدقة `1024×1024`.
-- **ماسح QR مدمج:** مسح رموز QR بالكاميرا المباشرة أو عبر رفع صورة من جهازك.
-- **الوضع الداكن والفاتح:** ثيم أسود افتراضي مع زر شمس/قمر للتبديل إلى الثيم الأبيض.
-- **دعم اللغتين:** واجهة باللغة العربية العامة مع إمكانية التبديل إلى الإنجليزية (`RTL / LTR`).
-
-### طريقة الاستخدام
-
-- **الموقع الإلكتروني:** افتح [الموقع المباشر](https://bmrmc.github.io/QR-STUDIO/) من متصفحك، ويمكنك تثبيته عبر **الإضافة إلى الشاشة الرئيسية**.
-- **تطبيق الأندرويد (APK):** ادخل إلى قسم [Releases](https://github.com/BMRMC/QR-STUDIO/releases/latest) في المستودع وحمّل ملف الـ `.apk` لتثبيته على هاتفك.
+**رابط الموقع المباشر:** [https://qr-studioapp.github.io/](https://qr-studioapp.github.io/)
 
 </div>
