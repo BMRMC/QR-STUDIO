@@ -18,9 +18,9 @@
 </p>
 
 <p>
-  <a href="https://YOUR-USERNAME.github.io/qr-studio/">Open Website</a> |
-  <a href="https://github.com/YOUR-USERNAME/qr-studio/releases/latest">Download Android APK</a> |
-  <a href="https://github.com/YOUR-USERNAME/qr-studio/issues">Report an Issue</a> |
+  <a href="https://BMRMC.github.io/qr-studio/">Open Website</a> |
+  <a href="https://github.com/BMRMC/qr-studio/releases/latest">Download Android APK</a> |
+  <a href="https://github.com/BMRMC/qr-studio/issues">Report an Issue</a> |
   <a href="#arabic-version">النسخة العربية</a>
 </p>
 
@@ -45,8 +45,8 @@
 
 ## How to Use
 
-- **Website (GitHub Pages):** Open [the live website](https://YOUR-USERNAME.github.io/qr-studio/) directly in your browser (also installable via **Add to Home Screen**).
-- **Android App (APK):** Go to [Releases](https://github.com/YOUR-USERNAME/qr-studio/releases/latest), download the `.apk` file, and install it on your phone.
+- **Website (GitHub Pages):** Open [the live website](https://BMRMC.github.io/qr-studio/) directly in your browser (also installable via **Add to Home Screen**).
+- **Android App (APK):** Go to [Releases](https://github.com/BMRMC/qr-studio/releases/latest), download the `.apk` file, and install it on your phone.
 
 ---
 
@@ -69,7 +69,7 @@
 
 ### طريقة الاستخدام
 
-- **الموقع الإلكتروني:** افتح [الموقع المباشر](https://YOUR-USERNAME.github.io/qr-studio/) من متصفحك، ويمكنك تثبيته عبر **الإضافة إلى الشاشة الرئيسية**.
-- **تطبيق الأندرويد (APK):** ادخل إلى قسم [Releases](https://github.com/YOUR-USERNAME/qr-studio/releases/latest) في المستودع وحمّل ملف الـ `.apk` لتثبيته على هاتفك.
+- **الموقع الإلكتروني:** افتح [الموقع المباشر](https://BMRMC.github.io/qr-studio/) من متصفحك، ويمكنك تثبيته عبر **الإضافة إلى الشاشة الرئيسية**.
+- **تطبيق الأندرويد (APK):** ادخل إلى قسم [Releases](https://github.com/BMRMC/qr-studio/releases/latest) في المستودع وحمّل ملف الـ `.apk` لتثبيته على هاتفك.
 
 </div>
